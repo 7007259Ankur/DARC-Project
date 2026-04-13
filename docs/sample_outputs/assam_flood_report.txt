@@ -1,0 +1,138 @@
+# DARC INCIDENT MANAGEMENT REPORT
+
+## SECTION 1 — INCIDENT CLASSIFICATION
+- **Disaster Type:** Severe monsoon flooding in Kamrup Metropolitan and Barpeta districts, Assam.
+- **Severity Level:** STATE (affecting 2+ districts, major urban areas, and critical infrastructure).
+- **Alert Level:** RED (immediate threat to life, infrastructure collapse, and escalating conditions).
+- **Coordinates:** 26.1353°N, 91.8617°E (Kamrup Metropolitan); 26.3229°N, 91.0063°E (Barpeta).
+- **Immediate Life Risk:** YES (85,000 displaced, 12 villages cut off, urban flooding, and embankment breach).
+
+## SECTION 2 — SITUATION ASSESSMENT
+- **Current Weather:** Guwahati (25.2°C, 0.1 mm rainfall, 19.4 km/h winds, 79% humidity); Barpeta (26.4°C, dry, 9.4 km/h winds, 68% humidity).
+- **Area Type:** Flood-prone plains (Brahmaputra basin) with urban flooding in Guwahati and rural isolation in Barpeta.
+- **Rescue Operation Feasibility:** Moderate to difficult; boats and helicopters essential for last-mile access. NH-27 submerged, and 12 villages cut off due to embankment breach. Conditions stable for 24–36 hours before forecasted heavy rainfall.
+
+## SECTION 3 — IMPACT ESTIMATION
+- **Population at Risk:** 3,750,000.
+- **Potential Casualties:** 187–750.
+- **Displaced Persons:** 1,250,000–1,312,500.
+- **Top 3 Resources Needed:** Emergency food packets, drinking water, boats/helicopters.
+
+## SECTION 4 — RESPONSE PLAN SUMMARY
+- [NDRF] — Deploy 3 flood rescue teams with 40 boats to **Fancy Bazar & Bharalumukh** for stranded evacuations; prioritize elderly/children — **CRITICAL**
+- [Assam SDRF] — Air-drop 5,000 emergency food packets + 20,000 water pouches to **12 cut-off villages near Nalbari breach** via Mi-17 helos — **CRITICAL**
+- [APDCL] — Dispatch 10 mobile generator units to **Kamrup Metro relief camps** (e.g., Sarusajai Stadium) for lighting/comms — **HIGH**
+- [Assam Police] — Enforce **NH-27 traffic diversion at Changsari** (use drone surveillance for real-time updates) — **HIGH**
+- [Assam Health Dept] — Set up 5 mobile medical units with cholera kits at **Barpeta’s Sorbhog & Chenga blocks** — **CRITICAL**
+
+## SECTION 5 — COMMUNICATIONS PACKAGE
+Here are the three tailored communications based on the provided disaster description and response plan:
+
+---
+
+### **COMMUNICATION 1: PUBLIC ADVISORY**
+**Header:** **DISASTER ALERT — KAMRUP METROPOLITAN & BARPETA, ASSAM — [DATE]**
+*(Translated into Assamese/Bodo below)*
+
+**Flooding Emergency:** Heavy monsoon rains have caused severe flooding in Guwahati (Fancy Bazar, Bharalumukh) and Barpeta. The Brahmaputra is above danger levels, and roads are submerged.
+
+**IMMEDIATE SAFETY ACTIONS:**
+1. **Move to higher ground** if water is rising near you. Do not wait for warnings.
+2. **Evacuate if told** by authorities—go to **Sarusajai Stadium (Guwahati) or Sorbhog College (Barpeta)** relief camps.
+3. **Avoid flooded roads**—NH-27 is closed; use **Changsari diversion** if traveling.
+4. **Boil drinking water**—floodwater may be contaminated.
+5. **Charge phones**—power/mobile networks may fail.
+
+**WHERE TO GET HELP:**
+- **Relief Camps:** Sarusajai Stadium (Guwahati), Sorbhog College (Barpeta), Chenga High School.
+- **Medical Aid:** Mobile health teams at Sorbhog & Chenga blocks.
+
+**DO NOT:**
+- ❌ **Swim or walk through floodwater** (hidden currents/debris).
+- ❌ **Touch fallen power lines**—report to 1912 (APDCL).
+- ❌ **Spread rumors**—only trust official updates.
+
+**EMERGENCY HELPLINES:**
+- **NDMA:** 1078
+- **Assam SDRF:** 108
+- **Assam Police:** 100
+- **Flood Control Room (Kamrup):** [Local Number]
+
+**Next Update:** [Time, e.g., 6:00 PM today]
+
+---
+**অসমীয়া/বোডো অনুবাদ:** *(Add translated text here)*
+
+---
+
+### **COMMUNICATION 2: NGO COORDINATION NOTICE**
+**Subject:** **URGENT: Flood Response Coordination – Kamrup/Barpeta – Resource Gaps & Division of Labor**
+
+**Situation Brief (as of [time]):**
+Severe Brahmaputra flooding has inundated **Guwahati (Fancy Bazar, Bharalumukh) and Barpeta**, displacing **85,000+ people** to relief camps. **12 villages near Nalbari** are cut off due to an embankment breach. NH-27 is submerged, power/mobile networks are intermittent, and heavy rain is forecast for 48 hours. Government priorities: **rescue (NDRF/SDRF), embankment repair (Army), and medical camps (Health Dept)**.
+
+**Confirmed Resource Gaps (NGO Support Needed):**
+1. **Shelter:** 10,000+ **family tents** (relief camps overflowing).
+2. **WASH:** **50,000+ sanitation kits** (soaps, menstrual hygiene products) for Barpeta camps.
+3. **Child/Female Safety:** **Dedicated spaces** for women/children in mixed camps (UNICEF to lead).
+4. **Livelihood:** **Fodder for livestock** (Chaygaon villages—Army airdrops insufficient).
+5. **Mental Health:** **Counselors** for trauma support (critical in Bharalumukh).
+
+**Specific Asks:**
+- **Red Cross/Gooj:** Deploy **mobile kitchens** at Sarusajai Stadium (capacity: 5,000 meals/day).
+- **Local NGOs (e.g., NEADS, C-NES):** Distribute **solar lamps** (priority: cut-off villages).
+- **All NGOs:** **Do not duplicate** government food/water drops (SDRF covering 12 villages).
+- **Reporting:** Send **daily activity logs** (format: [template]) to **EOC Kamrup** ([email/phone]) by 18:00 IST.
+
+**Coordination Point:**
+- **Emergency Operations Center (EOC):** Kamrup District HQ, Guwahati.
+- **Liaison Officer:** [Name], [Phone], [Email].
+
+**Avoid Overlap:**
+- Government is handling: **Rescue boats, NH-27 diversions, embankment repairs, and cholera kits**.
+
+---
+
+### **COMMUNICATION 3: GOVERNMENT INTER-AGENCY MEMO**
+**Subject:** **Disaster Response Activation – Kamrup Metropolitan/Barpeta – SEVERE (Red Alert)**
+
+**To:** District Collector (Kamrup/Barpeta), State Relief Commissioner, MoHA (Disaster Mgmt Division)
+**CC:** NDRF HQ, Gajraj Corps, APDCL Chairman
+
+**Situation Summary:**
+1. **Brahmaputra at Guwahati:** **38.5m** (danger mark: 38.0m) with rising trend; **85,000 displaced** across 42 relief camps.
+2. **Critical Infrastructure:**
+   - **NH-27 submerged** (Jagiroad-Baihata stretch); **Changsari diversion active** (police drones monitoring).
+   - **Nalbari embankment breach** (12 villages isolated); **Army’s 2 task forces** en route for repairs.
+3. **Utilities:** **60% power outage** in Kamrup Metro; **Bharalumukh mobile tower down** (BSNL satellite backhaul pending).
+4. **Forecast:** **200mm rain in 48 hours** (IMD warning).
+
+**Resources Activated:**
+| **Agency**       | **Asset**                          | **Quantity**       | **Status**          |
+|------------------|-----------------------------------|--------------------|---------------------|
+| NDRF             | Flood rescue teams + boats        | 3 teams / 40 boats | Deployed            |
+| Assam SDRF       | Mi-17 helos (food/water airdrops) | 2 helos            | En route to Nalbari |
+| APDCL            | Mobile generators                 | 10 units           | 6/10 dispatched     |
+| Indian Army      | Engineer task forces              | 2 teams            | ETA: 14:00 hrs      |
+| Health Dept      | Mobile medical units              | 5 units            | 2/5 operational     |
+
+**Immediate Decisions Required:**
+1. **Escalation Request:** **Additional 2 Mi-17 helos** from Eastern Command for **sustained airdrops** (current capacity insufficient for 12 villages).
+2. **NH-27 Clearance:** **Amphibious excavators** (PWD lacks 4/6 required; request MoRTH support).
+3. **Fund Release:** **₹5 crore** from SDRF for **tent procurement** (DM Kamrup to submit requisition).
+
+**Resource Deficits for State/Centre:**
+- **High-Priority:** 20,000 additional **water pouches/day** (current stock depleting).
+- **Medium-Priority:** **5 satellite phones** for cut-off villages (BSNL unable to provide).
+
+**Next Situation Report:** **18:00 IST** (via **SDRF Assam portal**).
+**Reporting Chain:** District EOC → State Relief Commissioner → MoHA (Disaster Division).
+
+**Action Endorsed By:**
+[Name], Communications Officer, DARC
+[Designation], Assam State Disaster Management Authority
+
+---
+
+## SECTION 6 — QUALITY EVALUATION
+[Full scorecard from response_evaluator will be inserted here.]

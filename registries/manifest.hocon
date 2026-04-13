@@ -1,0 +1,4 @@
+# DARC Agent Network Manifest
+{
+    "darc.hocon": true
+}
